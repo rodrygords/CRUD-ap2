@@ -1,0 +1,78 @@
+.main-layout {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, rgba(108, 99, 255, 0.12), rgba(78, 70, 217, 0.06));
+  border-bottom: 1px solid var(--border);
+  margin: 0 -1.25rem 2rem;
+  padding: 2rem 1.25rem;
+}
+
+.hero-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.03em;
+  margin-bottom: 0.35rem;
+}
+
+.hero-title::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 1.1em;
+  background: var(--primary);
+  border-radius: 4px;
+  margin-right: 0.6rem;
+  vertical-align: middle;
+}
+
+.hero-sub {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  padding-left: 0.85rem;
+}
+
+/* Two-column grid */
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 420px) 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.form-col {
+  position: sticky;
+  top: 80px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.5rem 1.25rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  letter-spacing: 0.03em;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 900px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-col {
+    position: static;
+  }
+}

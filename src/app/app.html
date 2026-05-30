@@ -1,0 +1,34 @@
+<app-navbar />
+
+<main class="main-layout">
+
+  <!-- Hero strip -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 class="hero-title">Gerenciamento de Veículos</h1>
+      <p class="hero-sub">Cadastre, edite e controle toda a sua frota em um só lugar.</p>
+    </div>
+  </section>
+
+  <div class="content-grid">
+
+    <!-- Formulário (cria ou edita) -->
+    <aside class="form-col">
+      <app-veiculo-form
+        [veiculoParaEditar]="veiculoEmEdicao"
+        (veiculoSalvo)="aoSalvar()" />
+    </aside>
+
+    <!-- Lista de veículos -->
+    <section class="list-col">
+      <app-veiculo-list
+        (editarSolicitado)="iniciarEdicao($event)" />
+    </section>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>🚗 GestãoVeículo &mdash; CRUD de Veículos &mdash; Angular + JSON Server</p>
+</footer>

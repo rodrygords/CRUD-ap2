@@ -1,0 +1,13 @@
+{
+  "veiculos": [
+    {
+      "id": "1",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "ano": 2022,
+      "preco": 125000,
+      "disponivel": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
